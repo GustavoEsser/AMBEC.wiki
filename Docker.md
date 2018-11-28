@@ -9,6 +9,8 @@ Abaixo podemos ver uma figura que ilustra essa diferença:
 
 ![Arquitetura](https://www.mundodocker.com.br/wp-content/uploads/2015/06/lxc-vm.jpg)
 
+# Instalando o Docker
+
 Neste etapa iremos instalar o docker em sua versão 17.03 em nossos hosts conforme tutorial abaixo que serve para qualquer tipo de distribuição linux. 
 
 ```
