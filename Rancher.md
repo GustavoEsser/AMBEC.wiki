@@ -41,7 +41,7 @@ Selecione a opção LOCAL, preencha os campos e clique no botão Enable Local Au
 
 Feche o browser e abra novamente. Agora, o Rancher irá solicitar um usuário e senha para acessar o seu painel de controle.
 
-
+![5](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher08_zpsif2yvaye.png) 
 
 
 
