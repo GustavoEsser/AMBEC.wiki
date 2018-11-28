@@ -38,5 +38,6 @@ O próximo passo, é configurar o Docker para inicializar junto com o SO, assim,
 ```
 $ sudo systemctl enable docker
 ```
-
+Com a etapa acima realizada iremos partir para a instalação do rancher que sera uma interface gráfica para administração de nosso containers.
+  
 Próximo: [Rancher](https://github.com/GustavoEsser/AMBEC/wiki/Rancher)
