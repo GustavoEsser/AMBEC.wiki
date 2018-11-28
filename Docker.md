@@ -11,8 +11,8 @@ Docker não é um sistema de virtualização tradicional. Enquanto em um ambient
 
 Neste etapa iremos instalar o docker em sua versão 17.03 em nossos hosts conforme tutorial abaixo que serve para qualquer tipo de distribuição linux. 
 
-<hr/> 
+```
 $ sudo curl https://releases.rancher.com/install-docker/17.03.sh | sh
-
+```
 
 Próximo: [Rancher](https://github.com/GustavoEsser/AMBEC/wiki/Rancher)
