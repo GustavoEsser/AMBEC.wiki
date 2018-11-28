@@ -23,3 +23,5 @@ Preencha os campos e clique em Create
 
 Antes de adicionar seu primeiro serviço ou iniciar um contêiner, você deve adicionar pelo menos um único host Linux que suporte o Docker e seja capaz de se comunicar com o servidor Rancher via HTTP. O Rancher suporta a adição de hosts Linux na forma de uma máquina virtual ou física de qualquer fornecedor de nuvem pública, nuvens local ou mesmo em servidores bare metal (físicos).
 
+``Observação: Para adicionar um host e necessário ter o docker instalado conforme a primeira etapa`` [Docker](https://github.com/GustavoEsser/AMBEC/wiki/Docker). 
+
