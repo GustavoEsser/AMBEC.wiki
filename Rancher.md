@@ -43,5 +43,6 @@ Feche o browser e abra novamente. Agora, o Rancher irá solicitar um usuário e 
 
 ![5](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher08_zpsif2yvaye.png) 
 
+Com a etapa acima realizada iremos partir para a etapa de adicionar os hosts ao rancher onde ficara rodando nossos serviços.
 
 Próximo: [Adicionando um host ao Rancher](https://github.com/GustavoEsser/AMBEC/wiki/Adicionando-um-host-ao-Rancher)
