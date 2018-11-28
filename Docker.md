@@ -14,7 +14,7 @@ Neste etapa iremos instalar o docker em sua versão 17.03 em nossos hosts confor
 ```
 $ sudo curl https://releases.rancher.com/install-docker/17.03.sh | sh
 ```
-o comando acima faz o download de um script e inicia a instalação do Docker versão 17.03.
+o comando acima faz o download de um script e inicia a instalação do docker em sua versão 17.03.
 
 Ao final da instalação, você verá a seguinte tela, que mostra que o Docker versão 17.03.2-ce foi instalado e pergunta se você que executar o comando para evitar que você precise digitar “sudo” sempre que for rodando algum comando Docker.
 
