@@ -25,3 +25,17 @@ Antes de adicionar seu primeiro serviço ou iniciar um contêiner, você deve ad
 
 ``Observação: Para adicionar um host e necessário ter o docker instalado conforme a primeira etapa`` [Docker](https://github.com/GustavoEsser/AMBEC/wiki/Docker). 
 
+### Para adicionar um host local: 
+
+Com o seu host já preparado – Docker instalado e configurado, na tela principal do Rancher Server:
+
+Clique em Infrastructure >> Hosts >> Add Host
+
+Selecione a opção Custom >> Preencha o IP do servidor host (192.168.1.41 no exemplo) >> copie o comando gerado >> Close
+
+O próximo passo, é executar o comando gerado pelo Rancher em seu host:
+
+O que esse comando faz é criar um container do Rancher Agent em seu host e apontar para o servidor Rancher.
+
+Após alguns minutos, o seu host já deve aparecer no painel do Rancher
+
