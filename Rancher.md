@@ -37,7 +37,7 @@ Clique no menú Admin >> Access Control
 
 Selecione a opção LOCAL, preencha os campos e clique no botão Enable Local Auto.
 
-![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-6_zpsljroon71.jpg) 
+![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher07_zpsahafstwf.png) 
 
 Feche o browser e abra novamente. Agora, o Rancher irá solicitar um usuário e senha para acessar o seu painel de controle.
 
