@@ -2,9 +2,7 @@
 
 Conforme definimos em nossa arquitetura na primeira camada recomendamos o uso de um ambiente em cloud computing ou virtualização, devido a facilidade para aumentar e diminuir os recursos das maquinas virtuais. conforme seu ambiente monitorado cresce você pode escalar as ferramenta de analise e prevenção também conforme sua demanda.
 
-Abaixo segue os getting started para subir seu primeiro ambiente em cloud computing nos principais fornecedores atualmente. 
-
-Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
+Abaixo segue os getting started para subir seu primeiro ambiente em cloud computing nos principais fornecedores atualmente. Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
 
 [Amazon - AWS](https://aws.amazon.com/pt/getting-started/)  
 [Google Cloud](https://cloud.google.com/getting-started/)  
