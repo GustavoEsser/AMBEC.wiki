@@ -13,7 +13,11 @@ Uma das inúmeras vantagens do Rancher é que ele roda dentro de um container Do
 ```
 $ docker run -d --restart=unless-stopped -p 8080:8080 rancher/server:stable
 ```
-Observação: a porta 8080 deve estar liberada em seu firewall. 
+Ao final da instalação, você verá a seguinte tela,
+
+![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.54.37_zpsjpnu3d9g.png) 
+
+``Observação: a porta 8080 deve estar liberada em seu firewall. ``
 
 Acessando o Rancher Server
 
@@ -21,7 +25,7 @@ Para acessar o Rancher, abre um browser e acesse o endereço
 
 http://<IP_DO_SERVIDOR>:8080
 
-
+![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.56.52_zpsb5intbsr.png) 
 
 
 
