@@ -35,7 +35,7 @@ Clique em Infrastructure >> Hosts >> Add Host
 
 Selecione a opção Custom >> Preencha o IP do servidor host (192.168.25.50 no exemplo) >> copie o comando gerado >> Close
 
-![5](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-4_zpsoncbsoc9.jpg) 
+![5](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/HOST%20ADD_zpsflh7dgbb.png) 
 
 O próximo passo, é executar o comando gerado pelo Rancher em seu host:
 
