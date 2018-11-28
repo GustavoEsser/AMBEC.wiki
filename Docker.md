@@ -7,5 +7,7 @@ Docker não é um sistema de virtualização tradicional. Enquanto em um ambient
 
 ![Arquitetura](https://www.mundodocker.com.br/wp-content/uploads/2015/06/lxc-vm.jpg)
 
+Neste etapa iremos apenas instalar o docker e nossos hosts 
+
 
 Próximo: [Rancher](https://github.com/GustavoEsser/AMBEC/wiki/Rancher)
