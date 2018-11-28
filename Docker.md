@@ -34,7 +34,7 @@ o resultado do comando sera este abaixo:
 
 ![2](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-3_zpsvf48aqnf.jpg) 
 
-O próximo passo, é configurar o Docker para inicializar junto com o SO, assim, se a sua VM reiniciar, o Docker será inicializado automaticamente.
+O próximo passo, é configurar o Docker para inicializar junto com o SO, assim, se caso a sua VM reiniciar, o Docker será inicializado automaticamente.
 ```
 $ sudo systemctl enable docker
 ```
