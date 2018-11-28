@@ -1,1 +1,25 @@
-Nesta
+Apos termos realizado a instalação do Rancher server iremos adicionar pelo menos um host ao rancher server. mas antes iremos criar nosso ambiente AMBEC.
+
+# O que é um ambiente?
+
+O Rancher suporta agrupamento de recursos em vários ambientes. Cada um com seu próprio conjunto de serviços e recursos de infraestrutura  gerenciado por um ou mais usuários ou equipes.
+
+Para configurar um novo ambiente:
+Acesse o servidor do Rancher em http://<ip-rancher-server>:8080
+
+Clique em Default >> Manage Environments >> Add Environment
+
+Preencha os campos e clique em Create
+
+![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-1_zpsqfyzb6md.jpg) 
+
+![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-2_zpso8p5yial.jpg)
+ 
+![3](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher_AMBEC_zpspjaq6sqq.png) 
+
+# Adicionando Hosts no Rancher
+
+## Mas o que é o host?
+
+Antes de adicionar seu primeiro serviço ou iniciar um contêiner, você deve adicionar pelo menos um único host Linux que suporte o Docker e seja capaz de se comunicar com o servidor Rancher via HTTP. O Rancher suporta a adição de hosts Linux na forma de uma máquina virtual ou física de qualquer fornecedor de nuvem pública, nuvens local ou mesmo em servidores bare metal (físicos).
+
