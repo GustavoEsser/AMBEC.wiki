@@ -4,13 +4,12 @@ Conforme definimos em nossa arquitetura na primeira camada recomendamos o uso de
 
 Abaixo segue os getting started para subir seu primeiro ambiente em cloud computing nos principais fornecedores atualmente. 
 
-Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
-
 [Amazon - AWS](https://aws.amazon.com/pt/getting-started/)  
 [Google Cloud](https://cloud.google.com/getting-started/)  
 [Brascloud](https://wiki.brascloud.com.br/display/PA/Getting+Started)  
 [Microsoft Azure](https://azure.microsoft.com/pt-br/get-started/)  
 [Digital Ocean](https://www.digitalocean.com/community/tags/getting-started?type=tutorials)  
 
+Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
   
 
