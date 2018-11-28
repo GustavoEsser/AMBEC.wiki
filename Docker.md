@@ -14,5 +14,29 @@ Neste etapa iremos instalar o docker em sua versão 17.03 em nossos hosts confor
 ```
 $ sudo curl https://releases.rancher.com/install-docker/17.03.sh | sh
 ```
+o comando acima faz o download de um script e inicia a instalação do Docker versão 17.03.
+
+Ao final da instalação, você verá a seguinte tela, que mostra que o Docker versão 17.03.2-ce foi instalado e pergunta se você que executar o comando para evitar que você precise digitar “sudo” sempre que for rodando algum comando Docker.
+
+![1](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2_zpsngjzyues.jpg) 
+
+```
+sudo usermod -aG docker $USER
+```
+onde esta o $USER é o nome do seu usuário, será necessário fazer um logout do usuário para funcionar.
+
+Para realizarmos o teste e verificar que esta tudo funcionando rode o comando abaixo.
+
+```
+docker run hello-world
+```
+o resultado do comando sera este abaixo:
+
+![2](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-3_zpsvf48aqnf.jpg) 
+
+O próximo passo, é configurar o Docker para inicializar junto com o SO, assim, se a sua VM reiniciar, o Docker será inicializado automaticamente.
+```
+$ sudo systemctl enable docker
+```
 
 Próximo: [Rancher](https://github.com/GustavoEsser/AMBEC/wiki/Rancher)
