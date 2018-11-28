@@ -31,13 +31,21 @@ Com o seu host já preparado – Docker instalado e configurado, na tela princip
 
 Clique em Infrastructure >> Hosts >> Add Host
 
-Selecione a opção Custom >> Preencha o IP do servidor host (192.168.1.41 no exemplo) >> copie o comando gerado >> Close
+![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-4_zpsoncbsoc9.jpg) 
+
+Selecione a opção Custom >> Preencha o IP do servidor host (192.168.25.50 no exemplo) >> copie o comando gerado >> Close
+
+![5](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-4_zpsoncbsoc9.jpg) 
 
 O próximo passo, é executar o comando gerado pelo Rancher em seu host:
+
 ```
 sudo docker run -e CATTLE_AGENT_IP="192.168.25.50"  --rm --privileged -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/rancher:/var/lib/rancher rancher/agent:v1.2.11 http://186.237.59.67:8080/v1/scripts/01F971AF3714E6BFC276:1514678400000:90xaZBoLRq6YUKLp0HGdzGrrGQY
 ```
 O que esse comando faz é criar um container do Rancher Agent em seu host e apontar para o servidor Rancher.
 
 Após alguns minutos, o seu host já deve aparecer no painel do Rancher
+
+![6]() 
+
 
