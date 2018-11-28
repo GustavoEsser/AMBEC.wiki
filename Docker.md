@@ -1,6 +1,6 @@
 Apos definirmos nosso ambiente linux iremos partir para parte de instalação do gerenciamento da infraestrutura, conforme definimos na arquitetura iremos utilizar nossas ferramentas em docker, com o objetivo de atender um dos princípios da arquitetura ser escalável e dinâmica.      
 
-# Mas o que é o docker?
+# Mas o que é o Docker?
 Docker é uma plataforma Open Source escrito em Go, que é uma linguagem de programação de alto desempenho desenvolvida dentro do Google, que facilita a criação e administração de ambientes isolados.
 
 Docker não é um sistema de virtualização tradicional. Enquanto em um ambiente de virtualização tradicional nós temos um S.O. completo e isolado, dentro do Docker nós temos recursos isolados que utilizando bibliotecas de kernel em comum (entre host e container), isso é possível pois o Docker utiliza como backend o nosso conhecido LXC.
