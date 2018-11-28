@@ -5,6 +5,9 @@ Docker é uma plataforma Open Source escrito em Go, que é uma linguagem de prog
 
 Docker não é um sistema de virtualização tradicional. Enquanto em um ambiente de virtualização tradicional nós temos um S.O. completo e isolado, dentro do Docker nós temos recursos isolados que utilizando bibliotecas de kernel em comum (entre host e container), isso é possível pois o Docker utiliza como backend o nosso conhecido LXC.
 
+             Abaixo podemos ver uma figura que ilustra essa diferença.
+
+
 ![Arquitetura](https://www.mundodocker.com.br/wp-content/uploads/2015/06/lxc-vm.jpg)
 
 Neste etapa iremos apenas instalar o docker e nossos hosts 
