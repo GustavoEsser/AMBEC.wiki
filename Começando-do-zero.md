@@ -11,5 +11,7 @@ Abaixo segue os getting started para subir seu primeiro ambiente em cloud comput
 [Digital Ocean](https://www.digitalocean.com/community/tags/getting-started?type=tutorials)  
 
 Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
+
+Observação: Iremos utilizar o sistema operacional linux (Red Hat, CentOS, Debian) 
   
 Próximo: [Docker](https://github.com/GustavoEsser/AMBEC/wiki/Docker)
