@@ -27,6 +27,19 @@ http://<IP_DO_SERVIDOR>:8080
 
 ![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.56.52_zpsb5intbsr.png) 
 
+Configurando autenticação local no Rancher Server
+
+A configuração que você deve fazer em seu Rancher Server é configurar a forma de autenticação de acesso. O Rancher suporta diversos tipos de autenticação – Microsoft Active Directory, Azure AD, GitHub, OpenLDAP, local, etc. iremos utilizar a autenticação local.
+
+Clique no menú Admin >> Access Control
+
+![3](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-6_zpsljroon71.jpg) 
+
+Selecione a opção LOCAL, preencha os campos e clique no botão Enable Local Auto.
+
+![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-6_zpsljroon71.jpg) 
+
+Feche o browser e abra novamente. Agora, o Rancher irá solicitar um usuário e senha para acessar o seu painel de controle.
 
 
 
