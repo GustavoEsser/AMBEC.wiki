@@ -43,7 +43,9 @@ Apos a inicialização de todos os containers abra em seu navegador http://seu-i
 ![4](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/ek%204_zpsv86puouo.png) 
 
 
+Com a etapa acima realizada iremos partir para a instalação do Kibana que sera uma interface de centralização das dashboards. 
 
+Próximo: [Kibana](https://github.com/GustavoEsser/AMBEC/wiki/Kibana)
 
 
 
