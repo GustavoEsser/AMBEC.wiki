@@ -34,6 +34,16 @@ Para iniciar a instalação, clique em Launch.
 
 ![2](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%202_zpspuuqg8mn.png) 
 
+Apos você vera a tela de carregamento dos containers do Elasticsearch
+
+![3](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%203_zpswtp4jbsc.png) 
+
+Apos a inicialização de todos os containers abra em seu navegador http://seu-ip:9200 e seu Elasticsearch já estará de up.
+
+![4](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/ek%204_zpsv86puouo.png) 
+
+
+
 
 
 
