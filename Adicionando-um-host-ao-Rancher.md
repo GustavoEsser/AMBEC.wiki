@@ -46,6 +46,6 @@ O que esse comando faz é criar um container do Rancher Agent em seu host e apon
 
 Após alguns minutos, o seu host já deve aparecer no painel do Rancher
 
-![6]() 
+![6](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2022.24.15_zpsrqtno04o.png) 
 
 
