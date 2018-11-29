@@ -8,14 +8,14 @@ O Logstash tem a função básica de receber dados de diferentes fontes, fazer a
 # O que é o Beats  ?
 Existem 6 módulos do Beats para diferentes propósitos:
 
-Filebeat: Faz a leitura do arquivo da log desejada, enviando-a para o Logstash que fará a inserção no Elasticsearch.
+**Filebeat**: Faz a leitura do arquivo da log desejada, enviando-a para o Logstash que fará a inserção no Elasticsearch.
 
-Metricbeat: Coleta as métricas do seu servidor (CPU, memória, IO, File system e etc) e os envia para o Elasticsearch.
+**Metricbeat**: Coleta as métricas do seu servidor (CPU, memória, IO, File system e etc) e os envia para o Elasticsearch.
 
-Packetbeat: Faz a coleta de métricas de tráfego de rede e você já deve imaginar para onde ele envia.
+**Packetbeat**: Faz a coleta de métricas de tráfego de rede e você já deve imaginar para onde ele envia.
 
-Winlogbeat: Faz a coleta das logs de eventos da sua infraestrutura Windows (blé).
+**Winlogbeat**: Faz a coleta das logs de eventos da sua infraestrutura Windows (blé).
 
-Auditbeat: Realiza um serviço de auditoria, monitorando a atividade dos usuários e processos dos seus servidores Linux (like an auditd).
+**Auditbeat**: Realiza um serviço de auditoria, monitorando a atividade dos usuários e processos dos seus servidores Linux (like an auditd).
 
-Heartbeat: Verifica a disponibilidade dos seus serviços, através de pings ICPM, TCP, HTTP e etc.
+**Heartbeat**: Verifica a disponibilidade dos seus serviços, através de pings ICPM, TCP, HTTP e etc.
