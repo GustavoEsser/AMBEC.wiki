@@ -35,4 +35,4 @@ Apos a inicialização de todos os containers abra em seu navegador e acesse htt
 
 Com a etapa acima realizada iremos partir para a instalação do logstash e do beats que será responsável pela coletas nos servidores monitorados.
  
-Próximo: [Logstash And Beats](https://github.com/GustavoEsser/AMBEC/wiki/Kibana)
+Próximo: [Logstash And Beats](https://github.com/GustavoEsser/AMBEC/wiki/Logstash-and-Beats)
