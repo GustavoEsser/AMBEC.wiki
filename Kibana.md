@@ -12,6 +12,21 @@ Neste exemplos temos como ira funcionar a comunicação entre eles:
 
 # Instalando o Kibana
 
+Neste etapa iremos instalar o Kibana através do catalogo do rancher novamente como fizemos com o Elasticsearch.
+> PORTA -> Porta do Kibana(5601 é a porta padrão).
 
+Basta acessar o catálogo do Rancher:
 
+Na barra de menu superior da interface do usuário do Rancher, clique em Catalog e , em seguida, All.
+
+Usando a caixa de pesquisa no canto superior direito, pesquise por "Kibana".
+
+Você verá uma unica versão do Kibana disponível.
+![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/kibana%201_zpshvh6lnyq.png) 
+
+Clique em View Details . Você precisará preencher algumas informações simples.
+Para iniciar a instalação, clique em Launch.
+
+![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Kibana%202_zpshwvqyn60.png) 
+ 
 Próximo: [Logstash And Beats](https://github.com/GustavoEsser/AMBEC/wiki/Kibana)
