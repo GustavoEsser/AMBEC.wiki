@@ -9,3 +9,9 @@ Através dela pode-se criar gráficos de pizza, linha, histograma, gráfico de g
 Neste exemplos temos como ira funcionar a comunicação entre eles:
 
 ![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Arquitetura%20ELK_zpsons9a48w.png) 
+
+# Instalando o Kibana
+
+
+
+Próximo: [Logstash And Beats](https://github.com/GustavoEsser/AMBEC/wiki/Kibana)
