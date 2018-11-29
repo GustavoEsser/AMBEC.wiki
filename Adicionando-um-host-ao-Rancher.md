@@ -48,4 +48,7 @@ Após alguns minutos, o seu host já deve aparecer no painel do Rancher
 
 ![6](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2022.24.15_zpsrqtno04o.png) 
 
+Com a etapa acima realizada iremos partir para a instalação do Elasticsearch que e uma ferramentas que permite o processamento (consulta) de conjuntos massivos de dados textuais em tempo real.
+
+Próximo: [Elasticsearch ](https://github.com/GustavoEsser/AMBEC/wiki/Elasticsearch)
 
