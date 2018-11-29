@@ -18,7 +18,9 @@ O Elasticsearch no entanto, se aproveita do Lucene na indexação e pesquisa de 
 # Instalando o Elasticsearch
 
 Neste etapa iremos instalar o Elasticsearch através do catalogo do rancher em nosso hosts que adicionamos anteriormente,não se esqueça de garantir pelo menos 4GB de memória livre no seu host.
- 
+
+> PORTA -> Porta do Elasticsearch (9200 é a porta padrão).
+
 Basta acessar o catálogo do Rancher:
 
 Na barra de menu superior da interface do usuário do Rancher, clique em Catalog e , em seguida, All.
