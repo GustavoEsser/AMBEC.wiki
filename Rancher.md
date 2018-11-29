@@ -4,7 +4,7 @@ Apos termos realizado a instalação do Docker iremos partir para instalação d
 
 > "Entenda o Rancher como um painel de controle e gerenciamento para sua infraestrutura de containers". 
 
-O Rancher é uma plataforma de software de código aberto que permite às organizações executar e gerenciar o Docker e o Kubernetes na produção. Com o Rancher, as organizações não precisam mais criar uma plataforma de serviços de contêiner do zero usando um conjunto distinto de tecnologias de código aberto. O Rancher fornece toda a pilha de software necessária para gerenciar contêineres na produção.
+O Rancher é um software open source que possibilita o gerenciamento completo dos containers Docker. Através dele é possível administrar todo seu ambiente, incluindo dns, balanceamento de carga, volumes, rede, entre outros. É possível ainda criar ambientes separados, por exemplo, “produção” e “testes” e conceder acessos a diferentes usuários, ou seja, você pode criar um pool de recursos no ambiente de testes e os próprios usuários e poderão criar quantos containers quiser e puder, isso é muito útil para da liberdade e ainda assim garantir controle do ambiente de produção.
 
 # Instalação 
 
