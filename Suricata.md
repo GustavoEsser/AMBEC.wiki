@@ -34,7 +34,89 @@ Para verificar os alertas resultantes, leia o arquivo fast.log:
 ```
 tail -f /var/log/suricata/fast.log
 ```
-# Criar uma dashboard no Kibana
+# Integrando com o Logstash
+
+Precisamos configurar Logstash a leitura da saída do arquivo eve.json. Crie um arquivo logstash.conf usando:
+
+```
+sudo touch /etc/logstash/conf.d/logstash.conf
+```
+Adicione o seguinte conteúdo para o arquivo (certifique-se de que o caminho para o arquivo eve.json está correto):
+```
+input {
+file {
+    path => ["/var/log/suricata/eve.json"]
+    codec =>  "json"
+    type => "SuricataIDPS"
+}
+
+}
+
+filter {
+if [type] == "SuricataIDPS" {
+    date {
+    match => [ "timestamp", "ISO8601" ]
+    }
+    ruby {
+    code => "
+        if event.get('[event_type]') == 'fileinfo'
+        event.set('[fileinfo][type]', event.get('[fileinfo][magic]').to_s.split(',')[0])
+        end
+    "
+    }
+
+    ruby{
+    code => "
+        if event.get('[event_type]') == 'alert'
+        sp = event.get('[alert][signature]').to_s.split(' group ')
+        if (sp.length == 2) and /\A\d+\z/.match(sp[1])
+            event.set('[alert][signature]', sp[0])
+        end
+        end
+        "
+    }
+}
+
+if [src_ip]  {
+    geoip {
+    source => "src_ip"
+    target => "geoip"
+    #database => "/opt/logstash/vendor/geoip/GeoLiteCity.dat"
+    add_field => [ "[geoip][coordinates]", "%{[geoip][longitude]}" ]
+    add_field => [ "[geoip][coordinates]", "%{[geoip][latitude]}"  ]
+    }
+    mutate {
+    convert => [ "[geoip][coordinates]", "float" ]
+    }
+    if ![geoip.ip] {
+    if [dest_ip]  {
+        geoip {
+        source => "dest_ip"
+        target => "geoip"
+        #database => "/opt/logstash/vendor/geoip/GeoLiteCity.dat"
+        add_field => [ "[geoip][coordinates]", "%{[geoip][longitude]}" ]
+        add_field => [ "[geoip][coordinates]", "%{[geoip][latitude]}"  ]
+        }
+        mutate {
+        convert => [ "[geoip][coordinates]", "float" ]
+        }
+    }
+    }
+}
+}
+
+output {
+elasticsearch {
+    hosts => "localhost"
+}
+}
+```
+Certifique-se de conceder as permissões corretas para o arquivo eve.json para que Logstash pode incluir o arquivo.
+```
+sudo chmod 775 /var/log/suricata/eve.json
+```
+
+# Criando uma dashboard no Kibana
 Neste artigo, nós fornecemos um painel de exemplo para exibir detalhes e tendências em seus alertas.
 
 1. Baixe o arquivo do painel [aqui](https://aka.ms/networkwatchersuricatadashboard) , o arquivo de visualização [aqui](https://aka.ms/networkwatchersuricatavisualization) e o arquivo de pesquisa [aqui](https://aka.ms/networkwatchersuricatasavedsearch).
