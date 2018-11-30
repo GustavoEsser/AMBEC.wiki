@@ -31,3 +31,4 @@ A instalação do Beats e bem simples e pode ser realizada através do link abai
 ```
 https://www.elastic.co/downloads/beats
 ```
+Próximo: [Suricata](https://github.com/GustavoEsser/AMBEC/wiki/Suricata)
