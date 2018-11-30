@@ -37,7 +37,7 @@ tail -f /var/log/suricata/fast.log
 # Criar uma dashboard no Kibana
 Neste artigo, nós fornecemos um painel de exemplo para exibir detalhes e tendências em seus alertas.
 
-1. Baixe o arquivo do painel aqui, o arquivo de visualização aqui e o arquivo de pesquisa aqui.
+1. Baixe o arquivo do painel ![aqui](https://aka.ms/networkwatchersuricatadashboard) , o arquivo de visualização ![aqui](https://aka.ms/networkwatchersuricatavisualization) e o arquivo de pesquisa ![aqui](https://aka.ms/networkwatchersuricatasavedsearch).
 
 2. Na guia Management (Gerenciamento) do Kibana, navegue até Saved Objects (Objetos Salvos) e importe todos os três arquivos. Em seguida, na guia Painel, você pode abrir e carregar o painel de exemplo.
 Você também pode criar suas próprias visualizações e painéis personalizados para métricas de seu próprio interesse.
