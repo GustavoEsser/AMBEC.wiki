@@ -31,4 +31,6 @@ A instalação do Beats e bem simples e pode ser realizada através do link abai
 ```
 https://www.elastic.co/downloads/beats
 ```
+Com a ferramenta acima escolhida iremos partir para a instalação do suricata neste caso iremos utilizar o Logstash devido alguns filtros que iremos fazer. Mas para frente abordaremos o uso do Beats.  
+
 Próximo: [Suricata](https://github.com/GustavoEsser/AMBEC/wiki/Suricata)
