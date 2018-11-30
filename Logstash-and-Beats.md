@@ -1,4 +1,4 @@
-Apos termos realizado a instalação do Elasticsearch e do kibana, iremos partir para instalação do agentes o Logstash e o Beats eles ficaram no servidores que deseja monitorar vamos entender a função entre eles e você defina qual utilizar em seu ambiente. 
+Apos termos realizado a instalação do Elasticsearch e do kibana, iremos partir para instalação do agentes o Logstash e o Beats eles ficaram no servidores que deseja monitorar vamos entender a diferença entre os dois componentes abaixo, e você define qual utilizar em seu ambiente. 
 
 # O que é o Logstash ?
 
