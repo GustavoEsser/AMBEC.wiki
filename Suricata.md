@@ -44,7 +44,7 @@ Você também pode criar suas próprias visualizações e painéis personalizado
 
 ![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/figure2_zpss2gsgqu1.png) 
 
-Com a etapa acima realizada iremos partir para a instalação do Wazuh que e uma ferramenta
+Com a etapa acima realizada iremos partir para a instalação do Wazuh que e uma ferramenta que realizara toda a integração entre OpenSCAP e o OSSEC.
 
 Próximo: [Wazuh and OpenSCAP](https://github.com/GustavoEsser/AMBEC/wiki/Elasticsearch)
 
