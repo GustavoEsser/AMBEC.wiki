@@ -128,5 +128,5 @@ Você também pode criar suas próprias visualizações e painéis personalizado
 
 Com a etapa acima realizada iremos partir para a instalação do Wazuh que e uma ferramenta que realizara toda a integração entre OpenSCAP e o OSSEC.
 
-Próximo: [Wazuh and OpenSCAP](https://github.com/GustavoEsser/AMBEC/wiki/Wazuh-and-OpenSCAP)
+Próximo: [Wazuh and OpenSCAP](https://github.com/GustavoEsser/AMBEC/wiki/Ossec-Wazuh-and-OpenSCAP)
 
