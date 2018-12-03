@@ -22,6 +22,8 @@ Serão necessário 3 hosts com seguinte configuração:
 | Rancher Host - 01    | 2 | 4GB  | 100GB |
 | Rancher Host - 02    | 2 | 4GB  | 100GB |
 
+Seguindo o modelo de arquitetura abaixo:
+
 # Arquitetura 
 
 ![Hosts](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/hosts_zpsdeiso7nf.png)
