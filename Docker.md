@@ -11,7 +11,7 @@ Abaixo podemos ver uma figura que ilustra essa diferença:
 
 # Instalando o Docker
 
-Neste etapa iremos instalar o docker em sua versão 17.03 em nossos hosts conforme tutorial abaixo que serve para qualquer tipo de distribuição linux. 
+Neste etapa iremos instalar o docker em sua versão 17.03 em nossos 3 hosts conforme tutorial abaixo que serve para qualquer tipo de distribuição linux. 
 
 ```
 $ sudo curl https://releases.rancher.com/install-docker/17.03.sh | sh
