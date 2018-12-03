@@ -1,4 +1,4 @@
-Apos termos realizado a instalação do Docker iremos partir para instalação do rancher server que ficara em um servidor somente para a ele.
+Apos termos realizado a instalação do Docker iremos partir para instalação do rancher manager que ficara em um servidor somente para a ele.
 
 # Mas o que é o Rancher?
 
