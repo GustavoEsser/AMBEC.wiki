@@ -16,6 +16,12 @@ Observação: Iremos utilizar o sistema operacional linux (Red Hat, CentOS, Debi
 
 Serão necessário 3 hosts com seguinte configuração: 
 
+| Host| CPU | Memoria| Disco|
+| ------------- |:-------------: |:-------------:| -----:|
+| Rancher Manager - 01 | 1 | 2GB  | 50GB  |
+| Rancher Host - 01    | 2 | 4GB  | 100GB |
+| Rancher Host - 02    | 2 | 4GB  | 100GB |
+
 # Arquitetura 
 
 ![Hosts](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/hosts_zpsdeiso7nf.png)
