@@ -13,5 +13,12 @@ Abaixo segue os getting started para subir seu primeiro ambiente em cloud comput
 Recomendamos que avalie cada fornecedor com base na usabilidade do portal, latência e custos,fica a critério do utilizador a escolha de seu provedor.  
 
 Observação: Iremos utilizar o sistema operacional linux (Red Hat, CentOS, Debian) 
+
+Serão necessário 3 hosts com seguinte configuração: 
+
+# Arquitetura 
+
+![Hosts](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/hosts_zpsdeiso7nf.png)
+
   
 Próximo: [Docker](https://github.com/GustavoEsser/AMBEC/wiki/Docker)
