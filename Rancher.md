@@ -15,7 +15,7 @@ $ docker run -d --restart=unless-stopped -p 8080:8080 rancher/server:stable
 ```
 Ao final da instalação, você verá a seguinte tela,
 
-![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.54.37_zpsjpnu3d9g.png) 
+![1](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.54.37_zpsjpnu3d9g.png) 
 
 ``Observação: a porta 8080 deve estar liberada em seu firewall. ``
 
@@ -25,7 +25,7 @@ Para acessar o Rancher, abre um browser e acesse o endereço
 
 http://<IP_DO_SERVIDOR>:8080
 
-![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.56.52_zpsb5intbsr.png) 
+![2](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2020.56.52_zpsb5intbsr.png) 
 
 Configurando autenticação local no Rancher Server
 
@@ -33,15 +33,15 @@ A configuração que você deve fazer em seu Rancher Server é configurar a form
 
 Clique no menú Admin >> Access Control
 
-![3](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-6_zpsljroon71.jpg) 
+![3](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-6_zpsljroon71.jpg) 
 
 Selecione a opção LOCAL, preencha os campos e clique no botão Enable Local Auto.
 
-![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher07_zpsahafstwf.png) 
+![4](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher07_zpsahafstwf.png) 
 
 Feche o browser e abra novamente. Agora, o Rancher irá solicitar um usuário e senha para acessar o seu painel de controle.
 
-![5](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher08_zpsif2yvaye.png) 
+![5](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher08_zpsif2yvaye.png) 
 
 Com a etapa acima realizada iremos partir para a etapa de adicionar os hosts ao rancher onde ficara rodando nossos serviços.
 
