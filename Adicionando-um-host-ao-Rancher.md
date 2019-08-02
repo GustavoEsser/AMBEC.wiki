@@ -11,11 +11,11 @@ Clique em Default >> Manage Environments >> Add Environment
 
 Preencha os campos e clique em Create
 
-![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-1_zpsqfyzb6md.jpg) 
+![1](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-1_zpsqfyzb6md.jpg) 
 
-![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-2_zpso8p5yial.jpg)
+![2](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-2_zpso8p5yial.jpg)
  
-![3](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher_AMBEC_zpspjaq6sqq.png) 
+![3](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Rancher_AMBEC_zpspjaq6sqq.png) 
 
 # Adicionando Hosts no Rancher
 
@@ -31,11 +31,11 @@ Com o seu host já preparado – Docker instalado e configurado, na tela princip
 
 Clique em Infrastructure >> Hosts >> Add Host
 
-![4](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-4_zpsoncbsoc9.jpg) 
+![4](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2-4_zpsoncbsoc9.jpg) 
 
 Selecione a opção Custom >> Preencha o IP do servidor host (192.168.25.50 no exemplo) >> copie o comando gerado >> Close
 
-![5](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/HOST%20ADD_zpsflh7dgbb.png) 
+![5](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/HOST%20ADD_zpsflh7dgbb.png) 
 
 O próximo passo, é executar o comando gerado pelo Rancher em seu host:
 
@@ -46,7 +46,7 @@ O que esse comando faz é criar um container do Rancher Agent em seu host e apon
 
 Após alguns minutos, o seu host já deve aparecer no painel do Rancher
 
-![6](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2022.24.15_zpsrqtno04o.png) 
+![6](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Captura%20de%20Tela%202018-11-28%20as%2022.24.15_zpsrqtno04o.png) 
 
 Com a etapa acima realizada iremos partir para a instalação do Elasticsearch que e uma ferramentas que permite o processamento (consulta) de conjuntos massivos de dados textuais em tempo real.
 
