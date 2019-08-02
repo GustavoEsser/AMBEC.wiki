@@ -20,7 +20,7 @@ o comando acima faz o download de um script e inicia a instalação do Docker em
 
 Ao final da instalação, você verá a seguinte tela, que mostra que o Docker versão 17.03.2-ce foi instalado e pergunta se você que executar o comando para evitar que você precise digitar “sudo” sempre que for rodar algum comando Docker.
 
-![1](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2_zpsngjzyues.jpg) 
+![1](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-2_zpsngjzyues.jpg) 
 
 ```
 sudo usermod -aG docker $USER
@@ -34,7 +34,7 @@ docker run hello-world
 ```
 o resultado do comando sera este abaixo:
 
-![2](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-3_zpsvf48aqnf.jpg) 
+![2](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/instalacao-rancher-3_zpsvf48aqnf.jpg) 
 
 O próximo passo, é configurar o Docker para inicializar junto com o SO, assim, se caso a sua VM reiniciar, o Docker será inicializado automaticamente.
 ```
