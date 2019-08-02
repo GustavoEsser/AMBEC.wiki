@@ -29,20 +29,20 @@ Usando a caixa de pesquisa no canto superior direito, pesquise por "Elasticsearc
 
 Você verá duas versões do Elasticsearch disponíveis, ambos funcionam bem, mas para este artigo, vamos nos ater à versão à esquerda.
 
-![1](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk_zpsv9xwim26.png) 
+![1](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk_zpsv9xwim26.png) 
 
 Clique em View Details . Você precisará preencher algumas informações simples.
 Para iniciar a instalação, clique em Launch.
 
-![2](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%202_zpspuuqg8mn.png) 
+![2](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%202_zpspuuqg8mn.png) 
 
 Apos você vera a tela de carregamento dos containers do Elasticsearch
 
-![3](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%203_zpswtp4jbsc.png) 
+![3](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/elk%203_zpswtp4jbsc.png) 
 
 Apos a inicialização de todos os containers abra em seu navegador http://seu-ip:9200 e seu Elasticsearch já estará de up.
 
-![4](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/ek%204_zpsv86puouo.png) 
+![4](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/ek%204_zpsv86puouo.png) 
 
 
 Com a etapa acima realizada iremos partir para a instalação do Kibana que sera uma interface de centralização das dashboards. 
