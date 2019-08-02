@@ -26,7 +26,7 @@ Seguindo o modelo de arquitetura abaixo:
 
 # Arquitetura 
 
-![Hosts](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/hosts_zpsdeiso7nf.png)
+![Hosts](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/hosts_zpsdeiso7nf.png)
 
   
 Próximo: [Docker](https://github.com/GustavoEsser/AMBEC/wiki/Docker)
