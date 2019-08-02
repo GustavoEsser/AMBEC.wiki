@@ -8,7 +8,7 @@ Através dela pode-se criar gráficos de pizza, linha, histograma, gráfico de g
 
 Neste exemplos temos como ira funcionar a comunicação entre eles:
 
-![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Arquitetura%20ELK_zpsons9a48w.png) 
+![1](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Arquitetura%20ELK_zpsons9a48w.png) 
 
 # Instalando o Kibana
 
@@ -22,16 +22,16 @@ Na barra de menu superior da interface do usuário do Rancher, clique em Catalog
 Usando a caixa de pesquisa no canto superior direito, pesquise por "Kibana".
 
 Você verá uma unica versão do Kibana disponível.
-![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/kibana%201_zpshvh6lnyq.png) 
+![1](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/kibana%201_zpshvh6lnyq.png) 
 
 Clique em View Details . Você precisará preencher algumas informações simples.
 Para iniciar a instalação, clique em Launch.
 
-![2](http://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Kibana%202_zpshwvqyn60.png) 
+![2](http://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/Kibana%202_zpshwvqyn60.png) 
 
 Apos a inicialização de todos os containers abra em seu navegador e acesse http://seu-ip:5601 e seu kibana já estará UP.
 
-![3](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/kibana_first_zpsvmgogrux.png) 
+![3](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/kibana_first_zpsvmgogrux.png) 
 
 Com a etapa acima realizada iremos partir para a instalação do logstash e do beats que será responsável pela coletas nos servidores monitorados.
  
