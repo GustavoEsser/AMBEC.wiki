@@ -124,7 +124,7 @@ Neste artigo, nós fornecemos um painel de exemplo para exibir detalhes e tendê
 2. Na guia Management (Gerenciamento) do Kibana, navegue até Saved Objects (Objetos Salvos) e importe todos os três arquivos. Em seguida, na guia Painel, você pode abrir e carregar o painel de exemplo.
 Você também pode criar suas próprias visualizações e painéis personalizados para métricas de seu próprio interesse.
 
-![1](https://i1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/figure2_zpss2gsgqu1.png) 
+![1](https://oi1247.photobucket.com/albums/gg627/gustavo1110/AMBEC/figure2_zpss2gsgqu1.png) 
 
 Com a etapa acima realizada iremos partir para a instalação do Wazuh que e uma ferramenta que realizara toda a integração entre OpenSCAP e o OSSEC.
 
